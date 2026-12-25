@@ -1,0 +1,1 @@
+# klasifikasi_sentimen_mbg_naivebayes_kel10
